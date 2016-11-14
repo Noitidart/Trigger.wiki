@@ -1,0 +1,2 @@
+## Notes to self
+* For browsers other then Firefox, the exe folder contents is zipped up. As on Chrome Webstore (CWS) you cannot upload with binary in there. And in each dir `os_name/` it should have `addon-name.exe` and `installer.zip`. `installer.zip` contains `installer.exe`. On mac/nix I need it zipped so it preserves the `chmod +x`. Otherwise when user double clicks it does nothing.

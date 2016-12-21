@@ -4,3 +4,4 @@
   * [ ] Edit page should show "removed hotkey" if come back to it after it was removed
 * [ ] Share dialog with comment, and progress updates
   * [ ] Maybe fix it so i can share multiple at once (or just for now have the modal blocking till its done)
+* [ ] On modifier up, if it happens after upping from the hotkey, it seems to be allowed through, make sure the modifier ups are not allowed until all keys are released

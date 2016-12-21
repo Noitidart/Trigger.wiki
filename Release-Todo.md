@@ -1,0 +1,6 @@
+## v1.0
+* [ ] On new command create, then assign hotkey, then enable hotkey, then share. I need to do exe removeHotkey addHotkeyo therwise it gets filename unknown
+* [ ] Update app page on focus
+  * [ ] Edit page should show "removed hotkey" if come back to it after it was removed
+* [ ] Share dialog with comment, and progress updates
+  * [ ] Maybe fix it so i can share multiple at once (or just for now have the modal blocking till its done)

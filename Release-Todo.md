@@ -6,3 +6,6 @@
   * [ ] Maybe fix it so i can share multiple at once (or just for now have the modal blocking till its done)
 * [ ] On modifier up, if it happens after upping from the hotkey, it seems to be allowed through, make sure the modifier ups are not allowed until all keys are released
 * [ ] Maybe don't show the oauth section until after approved.
+* Command functions
+  * [ ] Prepare tab for babel-polyfill
+  * [ ] Prepare tab for Comm

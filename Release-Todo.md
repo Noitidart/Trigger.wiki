@@ -7,6 +7,14 @@
 * [ ] On modifier up, if it happens after upping from the hotkey, it seems to be allowed through, make sure the modifier ups are not allowed until all keys are released
 * [x] Maybe don't show the oauth section until after approved.
 * [ ] Command functions
-  * [ ] Prepare tab for babel-polyfill
   * [x] Prepare tab for Comm
-  * [ ] Make it support babel at least for the code that eval's in the background.js scope
+  * [ ] Maybe find online API for babeling code if code includes `/*babel*/` in it
+    * [ ] If I do parent then maybe prepare tab for babel-polyfill
+
+### v1.1
+* [ ] Mac and Linux exe
+* [ ] Update on hotkey commands on homepage
+* [ ] Version looking on community page
+* [ ] Maybe filter by "Installed" on community page
+* [ ] Finish localization
+* [ ] Try to find a community to localize webext json files

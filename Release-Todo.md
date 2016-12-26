@@ -13,6 +13,8 @@
 
 ### v1.1
 * [ ] Mac and Linux exe
+
+### v1.2
 * [ ] Update on hotkey commands on homepage
 * [ ] Version looking on community page
 * [ ] Maybe filter by "Installed" on community page

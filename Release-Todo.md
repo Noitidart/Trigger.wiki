@@ -20,3 +20,4 @@
 * [ ] Maybe filter by "Installed" on community page
 * [ ] Finish localization
 * [ ] Try to find a community to localize webext json files
+* [ ] Any time `callIn('Exe', 'addHotkey'` fails then I should disable the hotkey IF it is enabled
